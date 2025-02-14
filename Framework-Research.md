@@ -4,5 +4,5 @@ Django allows for backend use and contains many python packages. Django is good 
 
 Flask serves as a micro web framework. Flask has a simple design and has tools for request handling and templating. Flask does not enforce project infrastructures and is therefore a micro web framework. It is compatible with Web Server Gateway Interface. Flask also supports extensions, which allow for flexibility. Flask highlight is its simplicity in terms of backend frameworks.
 
-Tornado is a framework that can support high traffic websites or applications. Tornado is an asynchronous network library. However, it is a slower web framework when used for python.
+Tornado is a framework that can support high traffic websites or applications. Tornado is an asynchronous network library. However, it is a slower web framework when used for python. Tornado allows for features that require asynchronous Input-Output, like chat servers and social media servers.
 
