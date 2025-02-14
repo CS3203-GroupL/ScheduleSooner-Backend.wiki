@@ -1,4 +1,4 @@
-For Our product ScheduleSooner, we need a backend framework that supports our chosen language of python. There are several options for backend frameworks that use python and therefore we compiled a list, marking their strengths to help us decide which backend framework to use that suits our product the best.
+For our product ScheduleSooner, we need a backend framework that supports our chosen language of python. There are several options for backend frameworks that use python and therefore we compiled a list, marking their strengths to help us decide which backend framework to use that suits our product the best.
 .
 Django allows for backend use and contains many python packages. Django is good for rapid development as well as allowing for clean designs. Django is well supported for rapid development since it also has framework security and allows for scalability. Django is also versatile in the sense we can build websites or management systems. It also provides ease of use in the sense it already has its own infrastructure with a template engine.
 
